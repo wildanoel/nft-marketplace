@@ -1,0 +1,11 @@
+node_modules
+artifacts
+cache
+coverage
+coverage.json
+.env
+typechain-types
+deployments
+dist
+*.log
+.DS_Store

@@ -1,0 +1,98 @@
+@import '@rainbow-me/rainbowkit/styles.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  background-color: #0a0a0a;
+  color: #fafafa;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  min-height: 100vh;
+  background-image: radial-gradient(
+      ellipse 80% 50% at 50% -20%,
+      rgba(99, 102, 241, 0.18),
+      transparent
+    ),
+    radial-gradient(ellipse 60% 50% at 80% 100%, rgba(139, 92, 246, 0.08), transparent);
+  background-attachment: fixed;
+}
+
+::selection {
+  background-color: rgba(99, 102, 241, 0.4);
+  color: #fafafa;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-accent px-5 py-2.5 text-sm font-semibold text-white transition-all hover:bg-accent-600 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-border bg-bg-secondary px-5 py-2.5 text-sm font-semibold text-text transition-all hover:border-border-strong hover:bg-bg-tertiary active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-medium text-text-muted transition-colors hover:bg-bg-secondary hover:text-text;
+  }
+
+  .input {
+    @apply w-full rounded-xl border border-border bg-bg-secondary px-4 py-3 text-sm text-text placeholder:text-text-subtle focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/30;
+  }
+
+  .label {
+    @apply mb-2 block text-sm font-medium text-text-muted;
+  }
+
+  .card {
+    @apply rounded-2xl border border-border bg-bg-card transition-all;
+  }
+
+  .card-hover {
+    @apply hover:-translate-y-1 hover:border-accent/40 hover:shadow-glow;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-1 rounded-full border border-border bg-bg-secondary px-2.5 py-0.5 text-xs font-medium text-text-muted;
+  }
+}
+
+.skeleton {
+  background: linear-gradient(90deg, #161618 0%, #1f1f23 50%, #161618 100%);
+  background-size: 1000px 100%;
+  animation: shimmer 2s linear infinite;
+}
