@@ -10,7 +10,7 @@ export function Footer() {
             <Sparkles className="h-3.5 w-3.5 text-white" />
           </span>
           <span className="text-sm">
-            <span className="font-semibold text-text">NFTMarket</span> &nbsp;·&nbsp;
+            <span className="font-semibold text-text">wildanoel</span> &nbsp;·&nbsp;
             &copy; {new Date().getFullYear()} All rights reserved.
           </span>
         </div>

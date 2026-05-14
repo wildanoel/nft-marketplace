@@ -27,7 +27,7 @@ export function Header() {
             <Sparkles className="h-4 w-4 text-white" />
           </span>
           <span className="text-base font-bold tracking-tight">
-            NFT<span className="text-accent-400">Market</span>
+            wildan<span className="text-accent-400">oel</span>
           </span>
         </Link>
 

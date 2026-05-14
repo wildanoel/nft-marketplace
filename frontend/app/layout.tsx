@@ -5,13 +5,13 @@ import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 
 export const metadata: Metadata = {
-  title: 'NFT Marketplace dApp',
+  title: 'wildanoel — NFT Marketplace',
   description:
-    'Mint, list, and trade NFTs on a fully on-chain marketplace. Built with Next.js, wagmi, and RainbowKit.',
-  keywords: ['NFT', 'marketplace', 'Web3', 'Ethereum', 'dApp', 'Sepolia'],
+    'Mint, list, and trade NFTs on a fully on-chain marketplace by wildanoel. Built with Next.js, wagmi, and RainbowKit.',
+  keywords: ['NFT', 'marketplace', 'Web3', 'Ethereum', 'dApp', 'Sepolia', 'wildanoel'],
   openGraph: {
-    title: 'NFT Marketplace dApp',
-    description: 'Mint, list, and trade NFTs on a fully on-chain marketplace.',
+    title: 'wildanoel — NFT Marketplace',
+    description: 'Mint, list, and trade NFTs on a fully on-chain marketplace by wildanoel.',
     type: 'website',
   },
 };
